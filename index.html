@@ -1,0 +1,937 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Waste Management | Smart Cities</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <a href="#home" class="logo">
+                    <div class="logo-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 6h18l-1.68 11.76a2 2 0 0 1-2 1.74H6.68a2 2 0 0 1-2-1.74L3 6z"/>
+                            <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                            <path d="M10 11V17"/>
+                            <path d="M14 11V17"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">Smart Waste</span>
+                </a>
+
+                <nav class="nav-desktop">
+                    <a href="#home" class="nav-link active" data-page="home">Home</a>
+                    <a href="#technologies" class="nav-link" data-page="technologies">Technologies</a>
+                    <a href="#benefits" class="nav-link" data-page="benefits">Benefits</a>
+                    <a href="#case-studies" class="nav-link" data-page="case-studies">Case Studies</a>
+                    <a href="#analytics" class="nav-link" data-page="analytics">Analytics</a>
+                    <a href="#login" class="nav-link" data-page="login">Login</a>
+                </nav>
+
+                <button class="mobile-menu-btn" id="mobileMenuBtn">
+                    <svg class="menu-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="3" y1="12" x2="21" y2="12"/>
+                        <line x1="3" y1="6" x2="21" y2="6"/>
+                        <line x1="3" y1="18" x2="21" y2="18"/>
+                    </svg>
+                    <svg class="close-icon hidden" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+
+            <nav class="nav-mobile hidden" id="mobileMenu">
+                <a href="#home" class="nav-link-mobile active" data-page="home">Home</a>
+                <a href="#technologies" class="nav-link-mobile" data-page="technologies">Technologies</a>
+                <a href="#benefits" class="nav-link-mobile" data-page="benefits">Benefits</a>
+                <a href="#case-studies" class="nav-link-mobile" data-page="case-studies">Case Studies</a>
+                <a href="#analytics" class="nav-link-mobile" data-page="analytics">Analytics</a>
+                <a href="#login" class="nav-link-mobile" data-page="login">Login</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Page -->
+        <section id="home" class="page active">
+            <!-- Hero Section -->
+            <div class="hero">
+                <div class="hero-background">
+                    <img src="https://images.unsplash.com/photo-1762805544550-f12a8ebceb2e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=1920" alt="Smart City">
+                </div>
+                <div class="container">
+                    <div class="hero-content">
+                        <h1 class="hero-title">Smart Waste Management for Future Cities</h1>
+                        <p class="hero-subtitle">Leveraging IoT, AI, and data analytics to create cleaner, more sustainable urban environments.</p>
+                        <div class="hero-buttons">
+                            <a href="#technologies" class="btn btn-primary" data-page="technologies">
+                                Explore Technologies
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="5" y1="12" x2="19" y2="12"/>
+                                    <polyline points="12 5 19 12 12 19"/>
+                                </svg>
+                            </a>
+                            <a href="#analytics" class="btn btn-secondary" data-page="analytics">View Analytics</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Stats Section -->
+            <div class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-value">40%</div>
+                            <div class="stat-label">Cost Reduction</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">60%</div>
+                            <div class="stat-label">Faster Collection</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">35%</div>
+                            <div class="stat-label">Less Emissions</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">80%</div>
+                            <div class="stat-label">Fill Level Accuracy</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Section -->
+            <div class="section bg-gray">
+                <div class="container">
+                    <div class="section-header">
+                        <h2 class="section-title">Key Features</h2>
+                        <p class="section-subtitle">Comprehensive solutions for modern waste management challenges</p>
+                    </div>
+
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <div class="feature-icon bg-blue">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="4" y="4" width="16" height="16" rx="2" ry="2"/>
+                                    <rect x="9" y="9" width="6" height="6"/>
+                                    <line x1="9" y1="1" x2="9" y2="4"/>
+                                    <line x1="15" y1="1" x2="15" y2="4"/>
+                                    <line x1="9" y1="20" x2="9" y2="23"/>
+                                    <line x1="15" y1="20" x2="15" y2="23"/>
+                                    <line x1="20" y1="9" x2="23" y2="9"/>
+                                    <line x1="20" y1="14" x2="23" y2="14"/>
+                                    <line x1="1" y1="9" x2="4" y2="9"/>
+                                    <line x1="1" y1="14" x2="4" y2="14"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">IoT Sensors</h3>
+                            <p class="feature-description">Real-time monitoring of waste levels in bins across the city using smart sensors.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon bg-purple">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Route Optimization</h3>
+                            <p class="feature-description">AI-powered route planning reduces fuel consumption and collection time by up to 40%.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon bg-green">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="18" y1="20" x2="18" y2="10"/>
+                                    <line x1="12" y1="20" x2="12" y2="4"/>
+                                    <line x1="6" y1="20" x2="6" y2="14"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Data Analytics</h3>
+                            <p class="feature-description">Advanced analytics provide insights into waste generation patterns and trends.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon bg-orange">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Real-time Alerts</h3>
+                            <p class="feature-description">Instant notifications when bins reach capacity, preventing overflow.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon bg-teal">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Sustainability</h3>
+                            <p class="feature-description">Reduce carbon footprint and promote environmental sustainability.</p>
+                        </div>
+
+                        <div class="feature-card">
+                            <div class="feature-icon bg-pink">
+                                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                    <circle cx="9" cy="7" r="4"/>
+                                    <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                    <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                                </svg>
+                            </div>
+                            <h3 class="feature-title">Citizen Engagement</h3>
+                            <p class="feature-description">Mobile apps enable citizens to report issues and track waste collection.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Showcase Section -->
+            <div class="section">
+                <div class="container">
+                    <div class="showcase-grid">
+                        <div class="showcase-content">
+                            <h2 class="showcase-title">Smart Bins with IoT Technology</h2>
+                            <p class="showcase-text">Our intelligent waste bins are equipped with ultrasonic sensors that monitor fill levels in real-time. This data is transmitted to a central management system, enabling efficient collection scheduling and preventing overflow situations.</p>
+                            <ul class="showcase-list">
+                                <li>Ultrasonic fill-level sensors</li>
+                                <li>Solar-powered operation</li>
+                                <li>Wireless connectivity (LoRaWAN/NB-IoT)</li>
+                            </ul>
+                        </div>
+                        <div class="showcase-image">
+                            <img src="https://images.unsplash.com/photo-1758707844930-809e8b67b46d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800" alt="Smart Recycling Bins">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CTA Section -->
+            <div class="cta-section">
+                <div class="container">
+                    <h2 class="cta-title">Ready to Transform Your City's Waste Management?</h2>
+                    <p class="cta-text">Join hundreds of smart cities worldwide in revolutionizing waste management with our cutting-edge solutions.</p>
+                    <a href="#case-studies" class="btn btn-white" data-page="case-studies">
+                        View Case Studies
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="5" y1="12" x2="19" y2="12"/>
+                            <polyline points="12 5 19 12 12 19"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Login Page -->
+        <section id="login" class="page">
+            <div class="page-hero bg-indigo-gradient">
+                <div class="container">
+                    <h1 class="page-title">Login</h1>
+                    <p class="page-subtitle">Enter your details so we can connect you with the nearest municipal corporation.</p>
+                </div>
+            </div>
+            <div class="section">
+                <div class="container">
+                    <div class="login-card">
+                        <h2 class="login-title">User Login</h2>
+                        <p class="login-subtitle">Provide your email, full name, and contact number to continue.</p>
+                        <form id="loginForm" class="login-form">
+                            <label for="login-fullname">Full Name</label>
+                            <input id="login-fullname" name="fullname" type="text" class="login-input" placeholder="Your full name" required>
+
+                            <label for="login-email">Email Address</label>
+                            <input id="login-email" name="email" type="email" class="login-input" placeholder="you@example.com" required>
+
+                            <label for="login-phone">Contact Number</label>
+                            <input id="login-phone" name="phone" type="tel" class="login-input" placeholder="Enter phone number" required>
+
+                            <button type="submit" class="btn btn-primary">Login</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technologies Page -->
+        <section id="technologies" class="page">
+            <div class="page-hero bg-blue-gradient">
+                <div class="container">
+                    <h1 class="page-title">Cutting-Edge Technologies</h1>
+                    <p class="page-subtitle">Explore the innovative technologies powering the future of urban waste management</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Sensing & Detection</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <div class="tech-icon bg-blue">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="2"/>
+                                    <path d="M12 2v2"/>
+                                    <path d="M12 20v2"/>
+                                    <path d="m4.93 4.93 1.41 1.41"/>
+                                    <path d="m17.66 17.66 1.41 1.41"/>
+                                    <path d="M2 12h2"/>
+                                    <path d="M20 12h2"/>
+                                    <path d="m6.34 17.66-1.41 1.41"/>
+                                    <path d="m19.07 4.93-1.41 1.41"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">Ultrasonic Sensors</h3>
+                            <p class="tech-description">Measure fill levels with 99% accuracy using sound wave technology</p>
+                        </div>
+
+                        <div class="tech-card">
+                            <div class="tech-icon bg-purple">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                    <circle cx="12" cy="13" r="4"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">Computer Vision</h3>
+                            <p class="tech-description">AI-powered cameras identify waste types and contamination</p>
+                        </div>
+
+                        <div class="tech-card">
+                            <div class="tech-icon bg-yellow">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">Weight Sensors</h3>
+                            <p class="tech-description">Track waste weight for accurate billing and analytics</p>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title mt-large">Connectivity</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <div class="tech-icon bg-green">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                                    <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                                    <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                                    <line x1="12" y1="20" x2="12.01" y2="20"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">LoRaWAN</h3>
+                            <p class="tech-description">Long-range, low-power wireless communication for urban deployment</p>
+                        </div>
+
+                        <div class="tech-card">
+                            <div class="tech-icon bg-teal">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+                                    <line x1="12" y1="18" x2="12.01" y2="18"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">NB-IoT</h3>
+                            <p class="tech-description">Cellular IoT technology for reliable city-wide coverage</p>
+                        </div>
+
+                        <div class="tech-card">
+                            <div class="tech-icon bg-indigo">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6.5 15a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
+                                    <path d="M17.5 15a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z"/>
+                                    <path d="M15.55 7A7.5 7.5 0 0 1 19 12"/>
+                                    <path d="M5 12a7.5 7.5 0 0 1 3.45-5"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">BLE Mesh</h3>
+                            <p class="tech-description">Bluetooth mesh networking for dense urban environments</p>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title mt-large">Intelligence & Analytics</h2>
+                    <div class="tech-grid">
+                        <div class="tech-card">
+                            <div class="tech-icon bg-pink">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2a10 10 0 1 0 10 10H12V2z"/>
+                                    <path d="M12 12V2"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">Machine Learning</h3>
+                            <p class="tech-description">Predictive algorithms optimize collection schedules</p>
+                        </div>
+
+                        <div class="tech-card">
+                            <div class="tech-icon bg-orange">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">Route Optimization</h3>
+                            <p class="tech-description">AI-powered routing reduces travel time by up to 40%</p>
+                        </div>
+
+                        <div class="tech-card">
+                            <div class="tech-icon bg-red">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <ellipse cx="12" cy="5" rx="9" ry="3"/>
+                                    <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/>
+                                    <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/>
+                                </svg>
+                            </div>
+                            <h3 class="tech-title">Big Data Analytics</h3>
+                            <p class="tech-description">Process millions of data points for actionable insights</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section bg-gray">
+                <div class="container">
+                    <h2 class="section-title">Technical Specifications</h2>
+                    <div class="specs-grid">
+                        <div class="spec-card">
+                            <div class="spec-label">Sensor Accuracy</div>
+                            <div class="spec-value">±2 cm</div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-label">Battery Life</div>
+                            <div class="spec-value">5-10 years</div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-label">Communication Range</div>
+                            <div class="spec-value">Up to 15 km</div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-label">Data Transmission</div>
+                            <div class="spec-value">Every 6-12 hours</div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-label">Operating Temperature</div>
+                            <div class="spec-value">-40°C to +85°C</div>
+                        </div>
+                        <div class="spec-card">
+                            <div class="spec-label">IP Rating</div>
+                            <div class="spec-value">IP67 (Waterproof)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Page -->
+        <section id="benefits" class="page">
+            <div class="page-hero bg-green-gradient">
+                <div class="container">
+                    <h1 class="page-title">Benefits & Impact</h1>
+                    <p class="page-subtitle">Discover how smart waste management transforms cities economically, environmentally, and socially</p>
+                </div>
+            </div>
+
+            <div class="section bg-gray">
+                <div class="container">
+                    <h2 class="section-title">Economic Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-stat">40%</div>
+                            <h3 class="benefit-title">Cost Reduction</h3>
+                            <p class="benefit-description">30-40% reduction in operational costs through optimized routes and schedules</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-stat">35%</div>
+                            <h3 class="benefit-title">Fuel Savings</h3>
+                            <p class="benefit-description">Reduce fuel consumption by up to 35% with intelligent route planning</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-stat">25%</div>
+                            <h3 class="benefit-title">Labor Efficiency</h3>
+                            <p class="benefit-description">Optimize workforce allocation and reduce overtime expenses</p>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title mt-large">Environmental Benefits</h2>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <div class="benefit-stat">-35%</div>
+                            <h3 class="benefit-title">Carbon Reduction</h3>
+                            <p class="benefit-description">Lower CO2 emissions through optimized collection routes</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-stat">+45%</div>
+                            <h3 class="benefit-title">Recycling Rates</h3>
+                            <p class="benefit-description">Increase recycling rates with better waste segregation</p>
+                        </div>
+                        <div class="benefit-card">
+                            <div class="benefit-stat">100%</div>
+                            <h3 class="benefit-title">Energy Efficiency</h3>
+                            <p class="benefit-description">Solar-powered sensors reduce energy consumption</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="container">
+                    <h2 class="section-title">Traditional vs Smart Waste Management</h2>
+                    <div class="comparison-table">
+                        <div class="table-header">
+                            <div class="table-cell">Metric</div>
+                            <div class="table-cell">Traditional System</div>
+                            <div class="table-cell">Smart System</div>
+                            <div class="table-cell">Improvement</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Collection Frequency</div>
+                            <div class="table-cell">3x per week (fixed)</div>
+                            <div class="table-cell">As needed (dynamic)</div>
+                            <div class="table-cell highlight">40% fewer trips</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Fill Level Awareness</div>
+                            <div class="table-cell">None</div>
+                            <div class="table-cell">Real-time monitoring</div>
+                            <div class="table-cell highlight">100% visibility</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Route Planning</div>
+                            <div class="table-cell">Static routes</div>
+                            <div class="table-cell">AI-optimized routes</div>
+                            <div class="table-cell highlight">35% time saved</div>
+                        </div>
+                        <div class="table-row">
+                            <div class="table-cell">Issue Detection</div>
+                            <div class="table-cell">Reactive (complaints)</div>
+                            <div class="table-cell">Proactive (alerts)</div>
+                            <div class="table-cell highlight">70% faster response</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Case Studies Page -->
+        <section id="case-studies" class="page">
+            <div class="page-hero bg-purple-gradient">
+                <div class="container">
+                    <h1 class="page-title">Success Stories</h1>+
+                    <p class="page-subtitle">Real-world results from cities around the globe transforming their waste management systems</p>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <div class="container">
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <div class="stat-value">500+</div>
+                            <div class="stat-label">Cities Worldwide</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">2.5M</div>
+                            <div class="stat-label">Smart Bins Deployed</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">45M</div>
+                            <div class="stat-label">Citizens Served</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">€380M</div>
+                            <div class="stat-label">Annual Savings</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section bg-gray">
+                <div class="container">
+                    <div class="case-study">
+                        <div class="case-study-header">
+                            <h2 class="case-study-title">Pune, India</h2>
+                            <div class="case-study-meta">
+                                <div class="meta-item">
+                                    <span class="meta-label">Population:</span>
+                                    <span class="meta-value">6.4M</span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Smart Bins:</span>
+                                    <span class="meta-value">6,400</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-study-content">
+                            <div>
+                                <h3 class="case-study-section">Challenge</h3>
+                                <p>Rapid urbanization creating overwhelming waste management challenges across multiple zones with inefficient collection routes.</p>
+                            </div>
+                            <div>
+                                <h3 class="case-study-section">Solution</h3>
+                                <p>Deployed 5,200 smart bins across Pune with real-time fill-level monitoring, AI-powered route optimization, and predictive analytics.</p>
+                            </div>
+                        </div>
+                        <div class="results-grid">
+                            <div class="result-card">
+                                <div class="result-value">₹18.5Cr</div>
+                                <div class="result-label">Annual Cost Savings</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">+48%</div>
+                                <div class="result-label">Collection Efficiency</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">-38%</div>
+                                <div class="result-label">CO₂ Reduction</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">-65%</div>
+                                <div class="result-label">Response Time</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study mt-large">
+                        <div class="case-study-header">
+                            <h2 class="case-study-title">Mumbai, India</h2>
+                            <div class="case-study-meta">
+                                <div class="meta-item">
+                                    <span class="meta-label">Population:</span>
+                                    <span class="meta-value">20.9M</span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Smart Bins:</span>
+                                    <span class="meta-value">10,800</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-study-content">
+                            <div>
+                                <h3 class="case-study-section">Challenge</h3>
+                                <p>Managing massive waste volumes across densely populated metropolitan areas with complex infrastructure and high operational costs.</p>
+                            </div>
+                            <div>
+                                <h3 class="case-study-section">Solution</h3>
+                                <p>Deployed 8,400 smart bins across all municipal zones with real-time monitoring, AI-powered route optimization, and predictive analytics.</p>
+                            </div>
+                        </div>
+                        <div class="results-grid">
+                            <div class="result-card">
+                                <div class="result-value">₹28.5Cr</div>
+                                <div class="result-label">Annual Cost Savings</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">+52%</div>
+                                <div class="result-label">Collection Efficiency</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">-42%</div>
+                                <div class="result-label">CO₂ Reduction</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">-70%</div>
+                                <div class="result-label">Response Time</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="case-study mt-large">
+                        <div class="case-study-header">
+                            <h2 class="case-study-title">Nashik, India</h2>
+                            <div class="case-study-meta">
+                                <div class="meta-item">
+                                    <span class="meta-label">Population:</span>
+                                    <span class="meta-value">2.2M</span>
+                                </div>
+                                <div class="meta-item">
+                                    <span class="meta-label">Smart Bins:</span>
+                                    <span class="meta-value">4,800</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="case-study-content">
+                            <div>
+                                <h3 class="case-study-section">Challenge</h3>
+                                <p>Managing waste in a historically significant city with increasing tourism and complex urban infrastructure challenges.</p>
+                            </div>
+                            <div>
+                                <h3 class="case-study-section">Solution</h3>
+                                <p>Integrated IoT sensors with AI-powered analytics and real-time monitoring system for optimal waste collection scheduling.</p>
+                            </div>
+                        </div>
+                        <div class="results-grid">
+                            <div class="result-card">
+                                <div class="result-value">₹12.3Cr</div>
+                                <div class="result-label">Annual Cost Savings</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">+44%</div>
+                                <div class="result-label">Route Optimization</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">68%</div>
+                                <div class="result-label">Recycling Rate</div>
+                            </div>
+                            <div class="result-card">
+                                <div class="result-value">+35%</div>
+                                <div class="result-label">Citizen Satisfaction</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Analytics Page -->
+        <section id="analytics" class="page">
+            <div class="page-hero bg-indigo-gradient">
+                <div class="container">
+                    <h1 class="page-title">Analytics Dashboard</h1>
+                    <p class="page-subtitle">Real-time insights and performance metrics</p>
+                </div>
+            </div>
+
+            <div class="analytics-stats">
+                <div class="container">
+                    <div class="analytics-grid">
+                        <div class="analytics-card">
+                            <div class="analytics-icon bg-blue">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 6h18l-1.68 11.76a2 2 0 0 1-2 1.74H6.68a2 2 0 0 1-2-1.74L3 6z"/>
+                                    <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                                </svg>
+                            </div>
+                            <div class="analytics-content">
+                                <div class="analytics-value">1049</div>
+                                <div class="analytics-label">Total Bins Monitored</div>
+                                <div class="analytics-change positive">+18</div>
+                            </div>
+                        </div>
+                        <div class="analytics-card">
+                            <div class="analytics-icon bg-green">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                                </svg>
+                            </div>
+                            <div class="analytics-content">
+                                <div class="analytics-value">4,212</div>
+                                <div class="analytics-label">Collections This Week</div>
+                                <div class="analytics-change negative">-8%</div>
+                            </div>
+                        </div>
+                        <div class="analytics-card">
+                            <div class="analytics-icon bg-purple">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                                    <circle cx="12" cy="10" r="3"/>
+                                </svg>
+                            </div>
+                            <div class="analytics-content">
+                                <div class="analytics-value">44</div>
+                                <div class="analytics-label">Active Routes</div>
+                                <div class="analytics-change positive">+5</div>
+                            </div>
+                        </div>
+                        <div class="analytics-card">
+                            <div class="analytics-icon bg-orange">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                    <polyline points="17 6 23 6 23 12"/>
+                                </svg>
+                            </div>
+                            <div class="analytics-content">
+                                <div class="analytics-value">57%</div>
+                                <div class="analytics-label">Avg Fill Level</div>
+                                <div class="analytics-change positive">+7%</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="container">
+                    <div class="chart-grid">
+                        <div class="chart-card">
+                            <h3 class="chart-title">Weekly Collection Trends</h3>
+                            <div class="chart-placeholder">
+                                <img src="https://images.unsplash.com/photo-1460925895917-adf4e4ed3f9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&q=80&w=800" alt="Weekly Collection Trends Chart">
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h3 class="chart-title">Fill Level Distribution</h3>
+                            <div class="fill-level-chart">
+                                <div class="fill-level-item">
+                                    <div class="fill-level-bar">
+                                        <div class="fill-level-progress bg-green" style="width: 23%"></div>
+                                    </div>
+                                    <div class="fill-level-label">
+                                        <span>0-50%</span>
+                                        <span>175 bins</span>
+                                    </div>
+                                </div>
+                                <div class="fill-level-item">
+                                    <div class="fill-level-bar">
+                                        <div class="fill-level-progress bg-blue" style="width: 38%"></div>
+                                    </div>
+                                    <div class="fill-level-label">
+                                        <span>26-50%</span>
+                                        <span>244 bins</span>
+                                    </div>
+                                </div>
+                                <div class="fill-level-item">
+                                    <div class="fill-level-bar">
+                                        <div class="fill-level-progress bg-orange" style="width: 29%"></div>
+                                    </div>
+                                    <div class="fill-level-label">
+                                        <span>51-75%</span>
+                                        <span>178 bins</span>
+                                    </div>
+                                </div>
+                                <div class="fill-level-item">
+                                    <div class="fill-level-bar">
+                                        <div class="fill-level-progress bg-red" style="width: 11%"></div>
+                                    </div>
+                                    <div class="fill-level-label">
+                                        <span>76-100%</span>
+                                        <span>67 bins</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="performance-insights">
+                        <h2 class="section-title">Performance Insights</h2>
+                        <div class="insights-grid">
+                            <div class="insight-card">
+                                <div class="insight-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+                                        <line x1="16" y1="2" x2="16" y2="6"/>
+                                        <line x1="8" y1="2" x2="8" y2="6"/>
+                                        <line x1="3" y1="10" x2="21" y2="10"/>
+                                    </svg>
+                                </div>
+                                <div class="insight-label">Peak Collection Day</div>
+                                <div class="insight-value">Saturday</div>
+                                <div class="insight-detail">588 tons collected</div>
+                            </div>
+                            <div class="insight-card">
+                                <div class="insight-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+                                        <polyline points="17 6 23 6 23 12"/>
+                                    </svg>
+                                </div>
+                                <div class="insight-label">Recycling Rate</div>
+                                <div class="insight-value">75.3%</div>
+                                <div class="insight-detail">+30% vs last month</div>
+                            </div>
+                            <div class="insight-card">
+                                <div class="insight-icon">
+                                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                                    </svg>
+                                </div>
+                                <div class="insight-label">System Uptime</div>
+                                <div class="insight-value">99.8%</div>
+                                <div class="insight-detail">Last 30 days</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div id="loginToast" class="login-toast">Great job — you're helping make the city cleaner and greener..🙏🏻..</div>
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 6h18l-1.68 11.76a2 2 0 0 1-2 1.74H6.68a2 2 0 0 1-2-1.74L3 6z"/>
+                                <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/>
+                                <path d="M10 11V17"/>
+                                <path d="M14 11V17"/>
+                            </svg>
+                        </div>
+                        <span class="logo-text">Smart Waste</span>
+                    </div>
+                    <p class="footer-description">Revolutionizing waste management in smart cities with cutting-edge technology and sustainable solutions.</p>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-list">
+                        <li><a href="#home" data-page="home">Home</a></li>
+                        <li><a href="#technologies" data-page="technologies">Technologies</a></li>
+                        <li><a href="#benefits" data-page="benefits">Benefits</a></li>
+                        <li><a href="#analytics" data-page="analytics">Analytics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h3 class="footer-title">Solutions</h3>
+                    <ul class="footer-list">
+                        <li><a href="#">Smart Bins</a></li>
+                        <li><a href="#">Route Optimization</a></li>
+                        <li><a href="#">IoT Sensors</a></li>
+                        <li><a href="#">Data Analytics</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h3 class="footer-title">Contact</h3>
+                    <ul class="footer-list">
+                        <li>Sunilchavan@gmail.com</li>
+                        <li>8530316580</li>
+                        <li>Smart City HQ, Tech District</li>
+                        
+                    </ul>
+                    <div id="complaintSection" class="footer-complaint">
+                        <h4 class="footer-complaint-title">Send a Complaint</h4>
+                        <p class="footer-note">Use this form to report an issue to your municipal corporation. Please provide contact details and location information.</p>
+                        <form class="footer-form" action="mailto:Sunilchavan@gmail.com" method="post" enctype="text/plain">
+                            <label class="footer-form-label" for="complaint-email">Email</label>
+                            <input id="complaint-email" name="email" type="email" class="footer-form-input" placeholder="Your email address" required>
+                            <label class="footer-form-label" for="complaint-phone">Phone</label>
+                            <input id="complaint-phone" name="phone" type="tel" class="footer-form-input" placeholder="Your phone number" required>
+                            <label class="footer-form-label" for="municipal">Nearest Municipal Corporation</label>
+                            <select id="municipal" name="municipal" class="footer-form-input">
+                                <option value="Pune Municipal Corporation">Pune Municipal Corporation</option>
+                                <option value="Nashik Municipal Corporation">Nashik Municipal Corporation</option>
+                                <option value="Mumbai Municipal Corporation">Mumbai Municipal Corporation</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <label class="footer-form-label" for="location">Location / Area</label>
+                            <select id="location" name="location" class="footer-form-input">
+                                <option value="Tech District">Tech District</option>
+                                <option value="Market Street">Market Street</option>
+                                <option value="City Center">City Center</option>
+                                <option value="Riverside">Riverside</option>
+                                <option value="Other">Other</option>
+                            </select>
+                            <textarea name="message" placeholder="Describe the issue" rows="4"></textarea>
+                            <button type="submit" class="btn btn-white">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>Solid Waste Management System</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
